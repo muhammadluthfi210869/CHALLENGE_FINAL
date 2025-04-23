@@ -1,0 +1,146 @@
+[
+    {
+        "type": "Tiket",
+        "movie_title": "Avengers",
+        "total": -140000,
+        "studio": "Regular",
+        "theater": "Theater 1",
+        "cinema": "CGV Grand Indonesia",
+        "seats": "A1, A2",
+        "show_date": "15 Januari 2026",
+        "show_time": "10:00",
+        "status": "Sukses",
+        "timestamp": "23/04/2025 07:31",
+        "transaction_id": "076043b3-733e-4278-a08d-f6c563ccd57b"
+    },
+    {
+        "type": "Top Up",
+        "total": 500000,
+        "previous_balance": 63000,
+        "new_balance": 563000,
+        "payment_method": "Bank BCA",
+        "status": "Sukses",
+        "timestamp": "23/04/2025 07:22",
+        "transaction_id": "ed48dad2-9bd0-4aaa-8e6e-0011015c8423"
+    },
+    {
+        "type": "Makanan",
+        "items": [
+            {
+                "name": {
+                    "id": "F2",
+                    "name": "Popcorn (M)",
+                    "price": 35000,
+                    "category": "Makanan",
+                    "image": "popcorn_medium.jpg"
+                },
+                "quantity": 1,
+                "price": 0
+            }
+        ],
+        "total": -35000,
+        "status": "Sukses",
+        "transaction_id": "65863781-ee7a-4778-9627-6f73923557ed",
+        "timestamp": "23/04/2025 07:22"
+    },
+    {
+        "type": "Makanan",
+        "items": [
+            {
+                "name": "Pesanan Makanan",
+                "quantity": 1,
+                "price": 0
+            }
+        ],
+        "total": 0,
+        "status": "Sukses",
+        "transaction_id": "705accf6-9b01-44b9-bbfe-b1ffea642c2d",
+        "timestamp": "23/04/2025 07:21"
+    },
+    {
+        "type": "Makanan",
+        "items": [
+            {
+                "name": {
+                    "id": "F2",
+                    "name": "Popcorn (M)",
+                    "price": 35000,
+                    "category": "Makanan",
+                    "image": "popcorn_medium.jpg"
+                },
+                "quantity": 1,
+                "price": 0
+            }
+        ],
+        "total": -35000,
+        "status": "Sukses",
+        "transaction_id": "76b85e4c-66dd-4d8f-bd87-f48e12cb3f17",
+        "timestamp": "23/04/2025 07:21"
+    },
+    {
+        "type": "Tiket",
+        "movie_title": "The Matrix",
+        "total": -136000,
+        "studio": "Regular",
+        "theater": "Theater 1",
+        "cinema": "CGV Grand Indonesia",
+        "seats": "A1, A2",
+        "show_date": "23 April 2025",
+        "show_time": "10:00",
+        "status": "Sukses",
+        "timestamp": "23/04/2025 07:20",
+        "transaction_id": "329198ec-7fa7-4723-b260-9114c5b3f84c"
+    },
+    {
+        "type": "Tiket",
+        "movie_title": "Dune: Part Two",
+        "total": -144000,
+        "studio": "Regular",
+        "theater": "Theater 1",
+        "cinema": "CGV Grand Indonesia",
+        "seats": "A1, A2",
+        "show_date": "23 April 2025",
+        "show_time": "10:00",
+        "status": "Sukses",
+        "timestamp": "23/04/2025 07:16",
+        "transaction_id": "2df91cc8-48fe-4a6e-b7cc-7b40a5efb6f6"
+    },
+    {
+        "type": "Tiket",
+        "movie_title": "The Matrix",
+        "total": -136000,
+        "studio": "Regular",
+        "theater": "Theater 1",
+        "cinema": "CGV Grand Indonesia",
+        "seats": "A3, A4",
+        "show_date": "22 April 2025",
+        "show_time": "17:30",
+        "status": "Sukses",
+        "timestamp": "22/04/2025 11:17",
+        "transaction_id": "c1414bff-08d0-48de-89eb-f08f3e22ae18"
+    },
+    {
+        "type": "Tiket",
+        "movie_title": "John Wick: Chapter 4",
+        "total": -140000,
+        "studio": "Regular",
+        "theater": "Theater 1",
+        "cinema": "CGV Grand Indonesia",
+        "seats": "A1, A2",
+        "show_date": "22 April 2025",
+        "show_time": "17:30",
+        "status": "Sukses",
+        "timestamp": "22/04/2025 11:10",
+        "transaction_id": "ca004ab7-aab9-4673-b738-eaf77136fe84"
+    },
+    {
+        "type": "Top Up",
+        "total": 1000000,
+        "previous_balance": 0,
+        "new_balance": 1000000,
+        "payment_method": "Bank BCA",
+        "status": "Sukses",
+        "timestamp": "22/04/2025 11:08",
+        "transaction_id": "998a95ff-83b4-4f59-93b2-b0c7116437ad"
+    }
+]
