@@ -1,0 +1,21 @@
+# Local databases (created on first run; movies are seeded by MovieModel.initialize_movies)
+*.db
+*.sqlite*
+
+# Runtime output
+data/history/
+data/*.temp.json
+temp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editor / Code Runner
+tempCodeRunnerFile*
+.vscode/
+.idea/
+
+# Env
+.env
